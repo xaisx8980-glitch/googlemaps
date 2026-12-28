@@ -1,0 +1,6 @@
+# Перевірено на Python 3.12 і 3.14, Streamlit 1.50 і 1.69,
+# pandas 2.3 і 3.1, Plotly 6.9 і 7.3.
+streamlit>=1.50,<2
+pandas>=2.3,<4
+plotly>=6.0,<8
+openpyxl>=3.1,<4
